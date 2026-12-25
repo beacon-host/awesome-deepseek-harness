@@ -679,3 +679,4 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [blmugknj/dsh-lazy-skills](https://github.com/blmugknj/dsh-lazy-skills) —— 面向 DeepSeek Harness 的省上下文技能目录：上下文中只留简短目录提示，按需调用 skill_search。
 - [BoWuGit/agent-skills-updater](https://github.com/BoWuGit/agent-skills-updater) —— 在 Claude Code、Codex、DeepSeek Harness、Pi、Amp、Cursor 与 Google Antigravity 中安装并自动更新一套 Agent Skills 组合。
 - [hutiy001/dsh-skill-spec-writing](https://github.com/hutiy001/dsh-skill-spec-writing) —— 把专利说明书撰写与定稿做成 DSH 全局技能：实施例组织法、三区段标号规则、docx 原位插入、标号审计与渲染复核。
+- [beacon-host/skill](https://github.com/beacon-host/skill) —— Agent skill：用 `curl` 把 HTML 文件、PDF、图片或文件夹发布为公开的 beacon.host 链接；24 小时页面无需注册。将 `skills/publish-website` 复制到 `~/.dsh/skills/` 即可使用。MIT。
